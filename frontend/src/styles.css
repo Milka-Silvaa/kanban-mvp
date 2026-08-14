@@ -1,0 +1,34 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #f4f6f8; color: #18212b; }
+button, input, textarea, select { font: inherit; }
+.container { max-width: 1200px; margin: 0 auto; padding: 40px 24px 64px; }
+header { margin-bottom: 24px; }
+.eyebrow { margin: 0 0 4px; font-size: 12px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #687585; }
+h1 { margin: 0; font-size: 34px; }
+.subtitle { margin: 8px 0 0; color: #687585; }
+.task-form { background: white; padding: 20px; border-radius: 14px; box-shadow: 0 5px 20px rgba(0,0,0,.06); margin-bottom: 24px; }
+.task-form h2 { margin-top: 0; font-size: 18px; }
+input, textarea, select { width: 100%; border: 1px solid #d6dce2; border-radius: 9px; padding: 10px 12px; background: #fff; }
+textarea { resize: vertical; margin-top: 10px; }
+.form-actions { display: flex; gap: 8px; margin-top: 12px; }
+button { border: 0; border-radius: 9px; padding: 10px 14px; cursor: pointer; background: #18212b; color: white; font-weight: 700; }
+button:disabled { opacity: .6; cursor: not-allowed; }
+button.secondary { background: #e9edf1; color: #18212b; }
+.board { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; align-items: start; }
+.column { min-height: 360px; background: #e9edf1; border-radius: 14px; padding: 14px; }
+.column-title { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.column-title h2 { font-size: 17px; margin: 0; }
+.column-title span { background: white; border-radius: 99px; padding: 3px 9px; font-size: 12px; }
+.cards { display: grid; gap: 10px; }
+.card { background: white; border-radius: 12px; padding: 14px; box-shadow: 0 3px 10px rgba(0,0,0,.05); }
+.card h3 { margin: 0 0 6px; font-size: 16px; }
+.card p { margin: 0 0 12px; color: #687585; font-size: 14px; white-space: pre-wrap; }
+.card-actions { display: grid; grid-template-columns: 1fr auto auto; gap: 6px; align-items: center; }
+.card-actions select { padding: 7px; font-size: 12px; }
+button.small { padding: 7px 9px; font-size: 12px; }
+button.danger { background: #9b2c2c; }
+.empty { padding: 30px 12px; text-align: center; color: #7b8794; font-size: 13px; }
+.loading, .error { padding: 14px; border-radius: 10px; margin-bottom: 18px; }
+.loading { background: white; }
+.error { background: #fdecec; color: #9b2c2c; border: 1px solid #f5c2c2; }
+@media (max-width: 850px) { .board { grid-template-columns: 1fr; } .container { padding: 24px 16px 40px; } }
